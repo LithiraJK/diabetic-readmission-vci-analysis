@@ -1,5 +1,12 @@
 import matplotlib.pyplot as plt
 # pyplot  → plt
 
+
+
 $ pip install matplotlib
+
+
+### data visualization library
+
+$ pip install seaborn // Windows
 
