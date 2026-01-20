@@ -1,12 +1,6 @@
-import matplotlib.pyplot as plt
-# pyplot  → plt
-
-
-
-$ pip install matplotlib
-
-
-### data visualization library
-
-$ pip install seaborn // Windows
-
+pandas
+numpy
+matplotlib
+seaborn
+requests
+beautifulsoup4
